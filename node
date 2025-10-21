@@ -1,0 +1,4 @@
+class TextNode(SSMLNode):
+    def __init__(self, text_content):
+        super().__init__(text_content=text_content)
+        self.tag = "text" # Placeholder tag for text content
